@@ -1,0 +1,8 @@
+streamlit
+kokoro>=0.9.4
+soundfile
+pydub
+openai
+moviepy==1.0.3
+gradio_client
+requests
